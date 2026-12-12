@@ -1,44 +1,17 @@
 {{-- Gambar kartu: foto (public/img/eco/{slug}.* atau unggahan Admin) atau ilustrasi SVG bawaan. Variabel: $slug, $path (opsional), $alt --}}
 @php
     $img = null;
-    
-    // --- TAMBAHAN UNTUK GAMBAR HERO ---
-    if ($slug === 'hero') {
-        $img = 'https://i.pinimg.com/1200x/45/79/aa/4579aa94f2dfdf9013c6016751bb803b.jpg'; // Pastikan ada titik koma (;) di akhir
-    }
-    // ----------------------------------
-
-    // --- GAMBAR DOMAIN PEMBELAJARAN ---
-    if ($slug === 'ecosystems-biodiversity') {
-        $img = 'https://i.pinimg.com/1200x/b4/d5/f2/b4d5f204f096831973664b146bb9bc9f.jpg';
-    }
-    if ($slug === 'climate-atmosphere') {
-        $img = 'https://i.pinimg.com/736x/0b/e8/90/0be8907c611faadfc2d0e2b8dd396356.jpg';
-    }
-    if ($slug === 'water-oceans') {
-        $img = 'https://i.pinimg.com/736x/5d/42/65/5d4265d43af39604b994f48805580f4b.jpg';
-    }
-    if ($slug === 'natural-resources-energy') {
-        $img = 'https://i.pinimg.com/736x/fa/75/b9/fa75b9ddd85fa2fd0286ba9299d091c0.jpg';
-    }
-    if ($slug === 'environmental-challenges-solutions') {
-        $img = 'https://i.pinimg.com/736x/72/ea/19/72ea197cf9b3be7b7b248539056a2377.jpg';
-    }
-
     foreach (['jpg', 'jpeg', 'png', 'webp'] as $x) {
         if (file_exists(public_path("img/eco/{$slug}.{$x}"))) { $img = asset("img/eco/{$slug}.{$x}"); break; }
     }
-    if (! empty($path)) { 
-        $img = str_starts_with($path, 'http') ? $path : asset('storage/'.$path); 
-    }
-    
+    if (! empty($path)) { $img = asset('storage/'.$path); }
     $scene = ['hutan-hujan-tropis' => 'forest', 'ecosystems-biodiversity' => 'forest', 'hero' => 'forest',
         'terumbu-karang' => 'reef', 'water-oceans' => 'waves', 'gurun' => 'desert', 'tundra' => 'tundra',
         'hutan-bakau' => 'mangrove', 'climate-atmosphere' => 'sky'][$slug] ?? 'hills';
     $g = 'g'.\Illuminate\Support\Str::random(8);
 @endphp
 @if($img)
-    <img src="{{ $img }}" alt="{{ $alt ?? '' }}" loading="lazy" class="art-img">
+    <img src="{{ $img }}" alt="{{ $alt ?? '' }}" loading="lazy" referrerpolicy="no-referrer" class="art-img">
 @else
 <svg class="art-svg" viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="{{ $alt ?? '' }}" xmlns="http://www.w3.org/2000/svg">
 @switch($scene)

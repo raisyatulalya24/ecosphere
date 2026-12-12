@@ -11,7 +11,6 @@ class EcosystemSeeder extends Seeder
     public function run(): void
     {
         $rows = [
-            // GANTI LINK GAMBAR DI PALING BAWAH TIAP EKOSISTEM
             ['Hutan Hujan Tropis', 'hutan-hujan-tropis', 'Amazon, Kongo, Asia Tenggara (termasuk Sumatra dan Kalimantan)', 'Tropis, lembap, hujan sepanjang tahun', '24–28 °C',
 "Hutan hujan tropis adalah hutan lebat di sekitar garis khatulistiwa yang menerima hujan hampir setiap bulan. Hutan ini hanya menutupi sekitar 6% daratan bumi, tetapi menjadi rumah bagi lebih dari separuh jenis tumbuhan dan hewan darat yang diketahui.
 Kunci kekayaannya adalah kombinasi cahaya matahari, suhu hangat, dan air yang melimpah sepanjang tahun. Ketiganya memungkinkan tumbuhan tumbuh sepanjang waktu sehingga makanan dan tempat berlindung selalu tersedia bagi hewan.
@@ -36,8 +35,7 @@ Serangga dan jamur — pengurai dan penyerbuk yang jumlah jenisnya mencapai juta
 Curah hujan lebih dari 2.000 mm per tahun.
 Kelembapan udara umumnya di atas 80%.
 Cahaya di lantai hutan sangat sedikit karena tertahan kanopi.
-Tanah asam dengan lapisan serasah tipis yang cepat terurai.",
-"https://i.pinimg.com/1200x/9a/3d/7d/9a3d7d8330a218e1149a2abb24c32089.jpg"], // <--- GANTI LINK GAMBAR HUTAN DI SINI
+Tanah asam dengan lapisan serasah tipis yang cepat terurai."],
 
             ['Terumbu Karang', 'terumbu-karang', 'Perairan tropis Indo-Pasifik, Karibia, Laut Merah (Segitiga Karang termasuk Indonesia)', 'Laut tropis, jernih, dan hangat', '23–29 °C',
 "Terumbu karang adalah struktur kapur di dasar laut dangkal yang dibangun oleh jutaan hewan kecil bernama polip karang selama ribuan tahun. Walau hanya menempati kurang dari 1% dasar laut, terumbu menjadi rumah bagi sekitar 25% kehidupan laut sehingga dijuluki hutan hujan lautan.
@@ -63,8 +61,7 @@ Bintang laut, bulu babi, dan kerang raksasa — penghuni dasar terumbu.",
 Kedalaman umumnya kurang dari 50 m agar cahaya cukup.
 Salinitas stabil sekitar 33–36 ppt.
 pH laut sekitar 8,1; pengasaman menghambat pembentukan kerangka.
-Air harus jernih, tanpa sedimen dan limbah berlebih.",
-"https://i.pinimg.com/736x/54/75/02/547502c8e83a0248be94cd9d957dd658.jpg"], // <--- GANTI LINK GAMBAR KARANG DI SINI
+Air harus jernih, tanpa sedimen dan limbah berlebih."],
 
             ['Gurun', 'gurun', 'Sahara, Arab, Gobi, Atacama, Gurun Sonora', 'Kering, curah hujan sangat rendah', 'Siang 30–45 °C, malam bisa di bawah 10 °C',
 "Gurun adalah wilayah dengan curah hujan kurang dari sekitar 250 mm per tahun. Gurun bukan selalu berpasir: banyak yang berbatu atau bertanah keras, dan ada pula gurun dingin seperti Gobi. Ciri utamanya adalah kekurangan air, bukan suhu panas.
@@ -90,8 +87,7 @@ Kalajengking dan serangga — aktif malam hari dan menjadi mangsa banyak hewan."
 Ketersediaan air sangat rendah; kelembapan udara sering di bawah 25%.
 Sinar matahari terik hampir sepanjang tahun.
 Tanah berpasir atau berbatu dengan kadar garam tinggi di beberapa tempat.
-Angin kencang dan badai pasir pada musim tertentu.",
-"https://i.pinimg.com/736x/f7/fa/7f/f7fa7f9a367c61c924284ea29b1e2c3a.jpg"], // <--- GANTI LINK GAMBAR GURUN DI SINI
+Angin kencang dan badai pasir pada musim tertentu."],
 
             ['Tundra', 'tundra', 'Arktik (Siberia, Alaska, Kanada Utara, Greenland) dan puncak pegunungan tinggi', 'Sangat dingin, kering, musim panas singkat', '−30 hingga 10 °C',
 "Tundra adalah dataran dingin tanpa pohon di dekat kutub atau di puncak gunung tinggi. Di bawah permukaannya terdapat permafrost, yaitu tanah yang membeku sepanjang tahun, sehingga akar pohon besar tidak dapat menembus.
@@ -117,8 +113,7 @@ Burung migran — datang saat musim panas untuk berkembang biak.",
 Curah hujan rendah, sebagian besar berupa salju.
 Angin kencang tanpa pohon yang menghalangi.
 Lapisan aktif tanah hanya mencair beberapa puluh sentimeter di musim panas.
-Tanah miskin hara dan tergenang saat mencair.",
-"https://i.pinimg.com/736x/45/b7/43/45b7436ff00c31a389da36c28d7d62a7.jpg"], // <--- GANTI LINK GAMBAR TUNDRA DI SINI
+Tanah miskin hara dan tergenang saat mencair."],
 
             ['Hutan Bakau (Mangrove)', 'hutan-bakau', 'Pesisir tropis dan subtropis, termasuk Indonesia yang memiliki bakau terluas di dunia', 'Tropis, pesisir, dipengaruhi pasang surut', '25–32 °C',
 "Hutan bakau tumbuh di pertemuan darat dan laut, tempat air tawar dari sungai bercampur dengan air asin. Pohon bakau beradaptasi dengan lumpur yang minim oksigen dan genangan pasang surut yang berubah dua kali sehari.
@@ -144,25 +139,15 @@ Bekantan dan lutung — primata yang memakan daun bakau di Kalimantan.",
 Suhu hangat sepanjang tahun, sekitar 25–32 °C.
 Pasang surut menggenangi dan mengeringkan lumpur secara berkala.
 Lumpur kaya bahan organik namun minim oksigen.
-Butuh perlindungan dari gelombang besar dan pencemaran minyak.",
-"https://i.pinimg.com/736x/2b/b9/10/2bb91013bfd9359d92e49169e136281a.jpg"], // <--- GANTI LINK GAMBAR BAKAU DI SINI
+Butuh perlindungan dari gelombang besar dan pencemaran minyak."],
         ];
 
-                foreach ($rows as [$name, $slug, $loc, $climate, $temp, $desc, $char, $flora, $fauna, $env, $image]) {
+        foreach ($rows as [$name, $slug, $loc, $climate, $temp, $desc, $char, $flora, $fauna, $env]) {
             Ecosystem::create([
-                'name' => $name, 
-                'slug' => $slug, 
-                'location' => $loc, 
-                'climate' => $climate, 
-                'temperature_range' => $temp,
-                'description' => $desc, 
-                'characteristics' => $char, 
-                'flora' => $flora, 
-                'fauna' => $fauna,
-                'environment_conditions' => $env, 
-                'image_path' => $image, // <--- UBAH BAGIAN INI SAJA
-                'is_active' => true,
+                'name' => $name, 'slug' => $slug, 'location' => $loc, 'climate' => $climate, 'temperature_range' => $temp,
+                'description' => $desc, 'characteristics' => $char, 'flora' => $flora, 'fauna' => $fauna,
+                'environment_conditions' => $env, 'is_active' => true,
             ]);
         }
- }
     }
+}
