@@ -1,0 +1,43 @@
+<?php
+
+return [
+    'accepted' => ':attribute harus disetujui.',
+    'array' => ':attribute harus berupa array.',
+    'boolean' => ':attribute harus bernilai benar atau salah.',
+    'confirmed' => 'Konfirmasi :attribute tidak sama.',
+    'email' => ':attribute harus berupa alamat email yang valid.',
+    'exists' => ':attribute yang dipilih tidak valid.',
+    'file' => ':attribute harus berupa berkas.',
+    'image' => ':attribute harus berupa gambar.',
+    'in' => ':attribute yang dipilih tidak valid.',
+    'integer' => ':attribute harus berupa bilangan bulat.',
+    'mimes' => ':attribute harus berformat: :values.',
+    'numeric' => ':attribute harus berupa angka.',
+    'required' => ':attribute wajib diisi.',
+    'string' => ':attribute harus berupa teks.',
+    'unique' => ':attribute sudah digunakan.',
+    'uploaded' => ':attribute gagal diunggah.',
+    'max' => [
+        'array' => ':attribute maksimal :max item.',
+        'file' => ':attribute maksimal :max KB.',
+        'numeric' => ':attribute maksimal :max.',
+        'string' => ':attribute maksimal :max karakter.',
+    ],
+    'min' => [
+        'array' => ':attribute minimal :min item.',
+        'file' => ':attribute minimal :min KB.',
+        'numeric' => ':attribute minimal :min.',
+        'string' => ':attribute minimal :min karakter.',
+    ],
+    'attributes' => [
+        'name' => 'Nama', 'email' => 'Email', 'password' => 'Password', 'title' => 'Judul',
+        'notes' => 'Catatan', 'description' => 'Deskripsi', 'characteristics' => 'Karakteristik',
+        'flora' => 'Flora', 'fauna' => 'Fauna', 'environment_conditions' => 'Kondisi lingkungan',
+        'image' => 'Gambar', 'is_active' => 'Status', 'category_id' => 'Kategori',
+        'ecosystem_id' => 'Ekosistem', 'simulation_id' => 'Simulasi', 'content' => 'Isi materi',
+        'sort_order' => 'Urutan', 'material_id' => 'Materi', 'question' => 'Pertanyaan',
+        'option_a' => 'Opsi A', 'option_b' => 'Opsi B', 'option_c' => 'Opsi C', 'option_d' => 'Opsi D',
+        'correct_option' => 'Jawaban benar', 'explanation' => 'Penjelasan',
+        'parameters' => 'Parameter', 'result_summary' => 'Ringkasan hasil',
+    ],
+];
